@@ -1,3 +1,5 @@
+> **Computer Vision Ödev 2:** [CIFAR-10 + ResNet-18 ve Gradio uygulaması](https://github.com/SemihSan/derinogrenme/tree/main/computer_vision_odev2) · [Ödev 2 deney raporu](https://github.com/SemihSan/derinogrenme/blob/main/computer_vision_odev2/results/main/REPORT.md)
+
 # MNIST ile MLP tabanlı el yazısı rakam tanıma
 
 PyTorch ile sıfırdan eğitilen, **CNN içermeyen** MLP projesi. En az iki hidden layer, ReLU, CrossEntropyLoss ve Adam kullanır. Eğitim, karşılaştırma ve kişisel el yazısı değerlendirmesi ayrı komutlardır.

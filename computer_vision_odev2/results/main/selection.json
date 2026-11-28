@@ -1,0 +1,7 @@
+{
+  "criterion": "minimum validation cross entropy (without label smoothing)",
+  "best_epoch": 20,
+  "validation_loss": 0.27413621368408203,
+  "test_evaluated_at_selection": false,
+  "checkpoint_sha256": "ddb2defe73a36a856c2ccd7b5f695e56db94fd66bcaf02ed5c1464791ef1ecb7"
+}

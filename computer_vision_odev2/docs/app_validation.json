@@ -1,0 +1,18 @@
+{
+  "url": "http://127.0.0.1:7860/",
+  "title": "CIFAR-10 Görüntü Sınıflandırma",
+  "tested_action": "Upload CIFAR-10 test index 0 via file chooser, click Sınıflandır",
+  "dataset_true_class": "cat",
+  "observed_prediction": "Kedi (cat)",
+  "observed_score": 0.9593,
+  "observed_pipeline_ms": 49.69,
+  "top3_visible": [
+    "Kedi (cat)",
+    "Kuş (bird)",
+    "Kurbağa (frog)"
+  ],
+  "student_phone_photo": false,
+  "screenshot_available": false,
+  "screenshot_note": "Ego screenshot timed out twice; prediction was verified using the browser's rendered DOM/snapshot.",
+  "visible_text": "Görüntüden nesne sınıfı\n\nCIFAR-10 üzerinde sıfırdan eğitilmiş ResNet-18 · Semih / 24120205084\n\nBir nesneyi belirgin gösteren fotoğraf yükleyin. Gerekirse nesnenin etrafını önce kırpın. Model yalnızca uçak, otomobil, kuş, kedi, geyik, köpek, kurbağa, at, gemi ve kamyon sınıflarını tanır.\n\nFotoğraf\nSınıflandır\nUygulamayı dene — CIFAR-10 test örneği (kişisel fotoğraf değildir)\nEn yüksek 3 sınıf skoru\nKedi (cat)\nKedi (cat)\n96%\nKuş (bird)\n1%\nKurbağa (frog)\n1%\nModele verilen 32×32 görüntü (büyütülmüş)\n\nTahmin: Kedi (cat)\n\nModel skoru: %95.93\n\nİşlem süresi: 49.69 ms — RGB/resize/normalize + CPU tahmin; UI/ağ hariç.\n\nSkorlar doğruluk garantisi değildir. Birden çok nesne veya bu 10 sınıfın dışındaki bir nesne içeren fotoğraflarda da model bu sınıflardan birini seçer. Proje deposu\n\nRuns\n·\nAPI üzerinden kullan\n·\nGradio ile oluşturulmuştur\n·\nAyarlar"
+}

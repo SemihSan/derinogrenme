@@ -234,8 +234,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10979,
-      "sha256": "1b818d901738c2277254cb01efc6ebd17ecadb869ee901f624110881f90aab61"
+      "bytes": 11253,
+      "sha256": "d6305795bcb90fceafd71a8abb118310b8d9711c196a01b7f8d3387eee430cb3"
     },
     {
       "path": "requirements-lock.txt",

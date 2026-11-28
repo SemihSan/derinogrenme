@@ -1,0 +1,19 @@
+{
+  "project_title": "CIFAR-10 ile ResNet-18 Tabanlı Görüntü Sınıflandırma",
+  "architecture": "resnet18_cifar",
+  "pretrained": false,
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.05,
+  "optimizer": "AdamW",
+  "scheduler": "CosineAnnealingLR",
+  "validation_per_class": 500,
+  "workers": 2,
+  "cpu_threads": 4,
+  "augmentation": "RandomCrop(32, padding=4), RandomHorizontalFlip(p=0.5)",
+  "selection_criterion": "minimum validation cross entropy (without label smoothing)",
+  "repository": "https://github.com/SemihSan/derinogrenme/tree/main/computer_vision_odev2"
+}

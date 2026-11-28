@@ -1,0 +1,6 @@
+{
+  "source": "CIFAR-10 official test",
+  "test_index": 0,
+  "true_class": "cat",
+  "student_phone_photo": false
+}
