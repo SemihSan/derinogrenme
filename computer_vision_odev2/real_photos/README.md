@@ -1,4 +1,10 @@
-# Telefonunla çekilecek beş farklı fotoğraf
+# Telefon fotoğrafları ve yeniden değerlendirme
+
+13 Aralık 2026'da kullanıcı tarafından ZIP içinde beş fotoğraf sağlandı. `images/01.jpeg`, `03.jpeg`, `04.jpeg` kedi; `02.jpeg` otomobil; `05.jpeg` van tipinde araçtır. Son görsel `automobile` yakın sınıfına eşlendi; bu etiket belirsizliği [değerlendirmede](../results/real_photos/OBSERVATIONS.md) açıklanır. Etiketler tahminlerden önce belirlendi. Orijinal JPEG baytları korunur; dosya adları ve özetler `import_provenance.json`, görsel etiket notları `label_notes.json` içindedir.
+
+Sonuç **3/5 = %60**; belirsiz van görseli hariç **2/4 = %50**. Görseller ve otomatik tablo [sonuç raporunda](../results/real_photos/REPORT.md) bulunur.
+
+## Yeni fotoğraflar için hazırlama
 
 Bu ödev için **kendi telefonunla beş farklı fotoğraf** çek. Aynı sınıftan birkaç farklı fotoğraf kabul edilir; beş farklı sınıf zorunlu değildir. İnternetten indirilen görselleri veya veri seti örneklerini kendi fotoğrafın olarak kullanma.
 
@@ -25,9 +31,9 @@ Bu tablo biçim örneğidir; etiketleri gerçekten çektiğin fotoğraflara gör
 3. Proje kökünde:
 
 ```powershell
-.\.venv\Scripts\python.exe evaluate_photos.py
+.\.venv\Scripts\python.exe evaluate_photos.py --output results/real_photos_repeat
 ```
 
 Komut tam beş farklı dosya gerektirir. Sonuçlar `results/real_photos/REPORT.md`, `predictions.json`, `photo_predictions.png` ve `processed/` altına yazılır. Mevcut sonuçlar korunur; tekrar için yeni `--output` kullan. Doğru/yanlış fotoğrafları, arka plan ve görüntü kalitesiyle birlikte yorumla; yalnızca yüzdeyi yazma.
 
-**Durum:** Beş fotoğraf henüz sağlanmadı; bu bölümün ölçümü ve fotoğrafa özgü yorumları bekliyor.
+**Durum:** Beş fotoğraf, etiketler, gerçek tahmin sonuçları ve başarı/başarısızlık yorumları eklendi. Van eşlemesinin sınırı raporda korunur.

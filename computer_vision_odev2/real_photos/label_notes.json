@@ -1,0 +1,11 @@
+{
+  "labeling_stage": "Etiketler model tahminleri görülmeden görsel incelemeyle belirlendi.",
+  "image_handling": "ZIP içindeki orijinal JPEG baytları korundu. Elle kırpma, döndürme, arka plan temizleme veya sonuçlara göre görsel seçimi yapılmadı. Mevcut ortak ön işleme uygulandı.",
+  "notes": {
+    "images/01.jpeg": "İç mekânda yakın çekim kedi.",
+    "images/02.jpeg": "Gece birden fazla otomobil; tamamı aynı hedef sınıfına ait.",
+    "images/03.jpeg": "Kaldırımda kedi; nesne görüntünün küçük bölümünü kaplıyor.",
+    "images/04.jpeg": "Bank üzerinde yatan kedi; alışılmış yatay duruştan farklı yönelim.",
+    "images/05.jpeg": "Hafif ticari/van tipinde araç. CIFAR-10 ayrı bir van sınıfı içermediğinden automobile en yakın operasyonel etiket olarak seçildi. Bu eşleme tartışmalıdır; büyük kamyon (truck) sınıfıyla eş tutulmadı. Beşli sonuca ek olarak bu örnek hariç duyarlılık sonucu raporlanmalıdır."
+  }
+}

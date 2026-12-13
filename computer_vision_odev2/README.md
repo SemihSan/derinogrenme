@@ -21,7 +21,7 @@
 
 [Tam rapor ve istenen proje şablonu](results/main/REPORT.md) · [Modeli açıklama notları](docs/MODELI_ACIKLAMA.md) · [Çalıştırma/doğrulama kaydı](docs/DOGRULAMA.md)
 
-**Kalan koşul:** Öğrencinin telefonuyla çektiği beş gerçek fotoğraf henüz sağlanmadı. Kişisel veri sonuçları ölçülmedi; bu bölüm tamamlanmadan ödevin bütün koşulları karşılanmış sayılmaz.
+**Gerçek fotoğraf değerlendirmesi:** Kullanıcının 13 Aralık 2026'da sağladığı beş fotoğraf mevcut modelle ölçüldü: **3/5 = %60 top-1 accuracy**. Üç kedi ve iki araç görüntüsü bulunuyor. Son araç van tipinde olduğu için `automobile` yakın sınıf eşlemesi kullanıldı; bu etiket belirsizliğiyle birlikte, son fotoğraf hariç sonuç **2/4 = %50** olarak da raporlandı. [Görseller, hatalar ve değerlendirme](results/real_photos/OBSERVATIONS.md).
 
 ## Kurulum
 
@@ -98,12 +98,12 @@ Model sınıfları: **uçak, otomobil, kuş, kedi, geyik, köpek, kurbağa, at, 
 
 ## Telefonla beş gerçek fotoğraf
 
-[Fotoğraf hazırlama talimatları](real_photos/README.md). **Öğrenci tarafından çekilen beş yeni fotoğraf henüz sağlanmadı.** Bu bölüm tamamlanana kadar ödevin gerçek görüntü koşulu eksiktir; veri seti örnekleri veya önceki rakam fotoğrafları bu bölüm yerine geçmez.
+[Gerçek fotoğraflar ve hazırlama talimatları](real_photos/README.md). Beş JPEG'in orijinalleri, etiketleri, kaynak özetleri ve sonuçları repo'dadır. [Otomatik sonuç tablosu](results/real_photos/REPORT.md) ve [fotoğrafa özgü yorumlar](results/real_photos/OBSERVATIONS.md) birlikte okunmalıdır. Model/ağırlıklar ve ön işleme kişisel fotoğraf sonuçlarıyla değiştirilmedi.
 
-Fotoğrafları `real_photos/images/` içine ekle, `real_photos/labels.csv` içine gerçek etiketleri yaz:
+Mevcut beş fotoğrafı kayıtlı sonuçları koruyarak yeniden değerlendirmek için:
 
 ```powershell
-.\.venv\Scripts\python.exe evaluate_photos.py
+.\.venv\Scripts\python.exe evaluate_photos.py --output results/real_photos_repeat
 ```
 
 Tam beş farklı dosya gerektirir. Her fotoğraf için gerçek/predicted sınıf, skor, işlem süresi ve doğru/yanlış sonucu; hepsinin görsel karşılaştırması ve raporu `results/real_photos/` altında oluşur. Beş fotoğraflık doğruluk genel gerçek dünya başarısı olarak yorumlanmaz. Bu görüntülere göre ek geliştirme yapılırsa yeni kişisel test örnekleri ayrılmalıdır.
@@ -136,7 +136,7 @@ Testler train/validation ayrımının ayrık/tam ve tekrarlanabilir olmasını, 
 python build_submission.py
 ```
 
-Kod, model checkpoint'i, ölçülmüş raporlar, uygulama dosyaları ve mevcut gerçek fotoğraf klasörü `dist/computer-vision-odev2.zip` içine alınır. `.venv`, önbellek, ham CIFAR-10 verisi ve geçici testler dışarıda tutulur. ZIP'te dosya boyutu/SHA-256 manifesti bulunur. Yerel Markdown bağlantıları ve arşiv içindeki dosyalar kontrol edilir. Beş gerçek fotoğraf eklenmeden hazırlanan paket, ödevin o bölümünü tamamlamış sayılmaz.
+Kod, model checkpoint'i, ölçülmüş raporlar, uygulama dosyaları, beş gerçek JPEG ve kişisel değerlendirme sonuçları pakete alınır. `.venv`, önbellek, ham CIFAR-10 verisi ve geçici testler dışarıda tutulur. ZIP'te dosya boyutu/SHA-256 manifesti bulunur. Yerel Markdown bağlantıları ve arşiv içindeki dosyalar kontrol edilir. Varsayılan ZIP mevcutsa farklı `--output` seç; güncel fotoğraflı paket `dist/computer-vision-odev2-final.zip` olarak hazırlanmıştır.
 
 ## Kaynaklar
 

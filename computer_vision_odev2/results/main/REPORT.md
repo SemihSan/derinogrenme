@@ -88,9 +88,25 @@ Seçilen epoch'ta train–validation accuracy farkı 6.39 yüzde puandır. Train
 
 Proje kökünde `python app.py` komutu Gradio uygulamasını başlatır. Kullanıcı bir görüntü yükler ve **Sınıflandır** düğmesine basar. Top-3 sınıf skorları, modele verilen 32×32 RGB görüntü ve ölçülen işlem süresi gösterilir. Model yalnızca CIFAR-10'un 10 sınıfından birini üretir; sınıf dışı nesneleri güvenilir biçimde ayırt edemez. Softmax skoru kalibre edilmiş doğruluk veya belirsizlik garantisi değildir. Yerel uygulama çalışır; genel internete yayınlandığı iddia edilmez.
 
-## Telefonla çekilen 5 gerçek fotoğraf — bekleyen bölüm
+## Telefonla çekilen 5 gerçek fotoğraf
 
-Öğrencinin yeni ödev için telefonuyla çektiği beş fotoğraf henüz sağlanmadı. Bu nedenle kişisel fotoğraf accuracy, başarı/başarısızlık yorumu ve görsel sonuçları henüz ölçülmedi. Önceki ödevdeki rakam fotoğrafları CIFAR-10 sınıflarıyla uyumlu değildir. Kullanıcı fotoğrafları ve gerçek sınıfları eklendikten sonra `evaluate_photos.py` çalıştırılmalıdır. Bu çıktı MNIST/CIFAR test görselleri veya internetten alınmış fotoğraflarla doldurulmaz.
+13 Aralık 2026'da kullanıcı beş farklı fotoğraf sağladı: üç kedi ve iki araç. Önceden seçilen aynı ResNet-18 checkpoint'i ve ön işleme ile, görüntüleri elle kırpmadan **3/5 = %60 top-1 accuracy** elde edildi. Kişisel fotoğraf sonuçlarıyla model yeniden eğitilmedi veya model/epoch seçilmedi.
+
+| Fotoğraf | Gerçek | Tahmin | Sonuç |
+|---|---|---|---|
+| 01 — yakın çekim kedi | cat | cat | Doğru |
+| 02 — gece otomobiller | automobile | automobile | Doğru |
+| 03 — kaldırımda küçük kedi | cat | bird | Yanlış |
+| 04 — bankta yatan kedi | cat | airplane | Yanlış |
+| 05 — van tipi araç | automobile (yakın sınıf eşlemesi) | automobile | Etiket varsayımı altında doğru |
+
+Son araç hafif ticari/van tipindedir; CIFAR-10'da ayrı bir van sınıfı bulunmaz. Automobile etiketine eşleme tahmin görülmeden yapıldı, ancak temiz bir sınıf içi etiket olarak kesin kabul edilmez. Bu fotoğraf hariç duyarlılık sonucu **2/4 = %50**'dir. Beşli %60 sonucu bu sınıf eşlemesine koşulludur; yorumda bu sınır göz ardı edilmemelidir.
+
+Yakın çekim kedide ayırıcı özellikler belirginken, 03'te nesne kadrajda küçük kalır; 04'te yönelim ve bank çizgileri farklıdır. Bunlar 32×32'ye indirgeme ile birlikte olası hata etkenleridir. Kontrollü bir nedensel test yapılmadığından hataların tek nedeninin bunlar olduğu söylenemez. Resmî testteki %91,29 ile bu küçük grubun %60 sonucu farklı dağılım ve sınıf kapsamlarına aittir. Beş örnek genel gerçek dünya başarısını tahmin etmek için yeterli değildir.
+
+[Rakamlarla ölçüm tablosu](../real_photos/REPORT.md) · [Başarılı/başarısız fotoğrafların yorumu ve etiket sınırı](../real_photos/OBSERVATIONS.md)
+
+![Kullanıcının beş fotoğrafı ve 32×32 model girdileri](../real_photos/photo_predictions.png)
 
 ## Kaynaklar
 

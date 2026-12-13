@@ -22,6 +22,8 @@
 
 Tarayıcı ekran görüntüsü alma iki denemede zaman aşımına uğradı. Bu nedenle uygulama ekran görüntüsü üretildiği iddia edilmez; başarılı yükleme/tahmin akışı tarayıcının render edilmiş DOM/snapshot çıktısıyla doğrulandı. Uygulama localhost üzerinde çalışır; internete yayınlanmadı.
 
-## Bekleyen gerçek fotoğraf koşulu
+## Gerçek fotoğraflar — 13 Aralık 2026 güncellemesi
 
-Öğrencinin bu ödev için telefonuyla çektiği beş farklı fotoğraf henüz sağlanmadı. Bu görüntüler, gerçek sınıfları, görsel tahmin karşılaştırmaları ve fotoğrafa özgü başarı/başarısızlık yorumları eklenmelidir. `real_photos/README.md` bu adımları açıklar. Önceki MNIST rakam fotoğrafları veya arayüz kontrolündeki CIFAR-10 örneği bu koşulu karşılamaz.
+Kullanıcı beş farklı JPEG içeren ZIP sağladı. Dosyalar değişmeden korundu, etiketler tahminlerden önce görsel incelemeyle belirlendi. Kayıtlı `best.pt` ve aynı ön işleme ile **3/5 (%60)** elde edildi. Yakın çekim kedi ve iki araç doğru; kaldırımdaki kedi kuş, banktaki kedi uçak olarak tahmin edildi. Son görsel van tipinde olduğundan automobile yakın sınıf eşlemesi koşulludur; o görsel hariç **2/4 (%50)** ayrıca raporlanır.
+
+Kaynak ZIP/JPEG özetleri, modelin seçimdeki checkpoint özetiyle eşleşmesi, beş farklı dosya bulunması ve ölçülen doğruluk kontrol edildi. Model ve inference kaynakları değiştirilmedi; eğitim/test metrikleri yeniden ayarlanmadı. [Görsel sonuçlar ve fotoğrafa özgü yorumlar](../results/real_photos/OBSERVATIONS.md), [bütünlük kaydı](../results/real_photos/verification.json).

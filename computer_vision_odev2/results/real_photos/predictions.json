@@ -1,0 +1,134 @@
+{
+  "records": [
+    {
+      "file": "images/01.jpeg",
+      "sha256": "5cf6c7689e7e7bc2288dc7b24cbf153edbb48ebf8847d5bd079a63bb134f4fbe",
+      "true": "cat",
+      "predicted": "cat",
+      "correct": true,
+      "top3": [
+        {
+          "class": "cat",
+          "label_tr": "Kedi",
+          "score": 0.9254510998725891
+        },
+        {
+          "class": "horse",
+          "label_tr": "At",
+          "score": 0.019443659111857414
+        },
+        {
+          "class": "dog",
+          "label_tr": "Köpek",
+          "score": 0.01632561907172203
+        }
+      ],
+      "pipeline_ms": 105.82300001988187
+    },
+    {
+      "file": "images/02.jpeg",
+      "sha256": "c872aa6a1966c8bb22930bd9f57eb5a2ad5f019937eb980ff3cd343e59d7e56e",
+      "true": "automobile",
+      "predicted": "automobile",
+      "correct": true,
+      "top3": [
+        {
+          "class": "automobile",
+          "label_tr": "Otomobil",
+          "score": 0.930009126663208
+        },
+        {
+          "class": "truck",
+          "label_tr": "Kamyon",
+          "score": 0.021560003980994225
+        },
+        {
+          "class": "airplane",
+          "label_tr": "Uçak",
+          "score": 0.01661469042301178
+        }
+      ],
+      "pipeline_ms": 107.55760001484305
+    },
+    {
+      "file": "images/03.jpeg",
+      "sha256": "8dad8b255f1ef52aed7c6230eb68748d2503ebb004a457ccc209cbbcfb84bdf8",
+      "true": "cat",
+      "predicted": "bird",
+      "correct": false,
+      "top3": [
+        {
+          "class": "bird",
+          "label_tr": "Kuş",
+          "score": 0.6754127740859985
+        },
+        {
+          "class": "airplane",
+          "label_tr": "Uçak",
+          "score": 0.09758112579584122
+        },
+        {
+          "class": "ship",
+          "label_tr": "Gemi",
+          "score": 0.06427083164453506
+        }
+      ],
+      "pipeline_ms": 100.00690000015311
+    },
+    {
+      "file": "images/04.jpeg",
+      "sha256": "77acc8353c075a03c5c4573d4e36a3ccd283f72281075332217bc48cc0921640",
+      "true": "cat",
+      "predicted": "airplane",
+      "correct": false,
+      "top3": [
+        {
+          "class": "airplane",
+          "label_tr": "Uçak",
+          "score": 0.4104316532611847
+        },
+        {
+          "class": "cat",
+          "label_tr": "Kedi",
+          "score": 0.21712343394756317
+        },
+        {
+          "class": "truck",
+          "label_tr": "Kamyon",
+          "score": 0.21694721281528473
+        }
+      ],
+      "pipeline_ms": 94.71269999630749
+    },
+    {
+      "file": "images/05.jpeg",
+      "sha256": "f2cb7dd764780ddd411d103e60539b55e166369586bf0542c7b7fc97aff2e6d4",
+      "true": "automobile",
+      "predicted": "automobile",
+      "correct": true,
+      "top3": [
+        {
+          "class": "automobile",
+          "label_tr": "Otomobil",
+          "score": 0.5334345698356628
+        },
+        {
+          "class": "airplane",
+          "label_tr": "Uçak",
+          "score": 0.24104976654052734
+        },
+        {
+          "class": "ship",
+          "label_tr": "Gemi",
+          "score": 0.1814415454864502
+        }
+      ],
+      "pipeline_ms": 85.3042000089772
+    }
+  ],
+  "count": 5,
+  "correct": 3,
+  "accuracy": 0.6,
+  "checkpoint": "results\\main\\best.pt",
+  "checkpoint_sha256": "ddb2defe73a36a856c2ccd7b5f695e56db94fd66bcaf02ed5c1464791ef1ecb7"
+}

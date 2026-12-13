@@ -1,0 +1,51 @@
+{
+  "source_archive": "WhatsApp Unknown 2026-12-13 at 19.52.23.zip",
+  "archive_sha256": "379ae00e29bae73ce1ff98390dd818f383942afcdfc335675bab6b7069272cc8",
+  "images": [
+    {
+      "original_name": "WhatsApp Image 2026-12-13 at 19.49.48.jpeg",
+      "file": "images/01.jpeg",
+      "sha256": "5cf6c7689e7e7bc2288dc7b24cbf153edbb48ebf8847d5bd079a63bb134f4fbe",
+      "size": [
+        1200,
+        1600
+      ]
+    },
+    {
+      "original_name": "WhatsApp Image 2026-12-13 at 19.50.05.jpeg",
+      "file": "images/02.jpeg",
+      "sha256": "c872aa6a1966c8bb22930bd9f57eb5a2ad5f019937eb980ff3cd343e59d7e56e",
+      "size": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "original_name": "WhatsApp Image 2026-12-13 at 19.50.42.jpeg",
+      "file": "images/03.jpeg",
+      "sha256": "8dad8b255f1ef52aed7c6230eb68748d2503ebb004a457ccc209cbbcfb84bdf8",
+      "size": [
+        1200,
+        1600
+      ]
+    },
+    {
+      "original_name": "WhatsApp Image 2026-12-13 at 19.52.10.jpeg",
+      "file": "images/04.jpeg",
+      "sha256": "77acc8353c075a03c5c4573d4e36a3ccd283f72281075332217bc48cc0921640",
+      "size": [
+        1200,
+        1600
+      ]
+    },
+    {
+      "original_name": "WhatsApp Image 2026-12-13 at 19.52.17.jpeg",
+      "file": "images/05.jpeg",
+      "sha256": "f2cb7dd764780ddd411d103e60539b55e166369586bf0542c7b7fc97aff2e6d4",
+      "size": [
+        1200,
+        1600
+      ]
+    }
+  ]
+}
