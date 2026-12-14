@@ -1,0 +1,211 @@
+{
+  "demo": [
+    {
+      "message": "Can I pay with a debit card?",
+      "expected": "check_payment_methods",
+      "kind": "in_scope",
+      "intent": "check_payment_methods",
+      "accepted": true,
+      "top3": [
+        {
+          "intent": "check_payment_methods",
+          "score": 0.7976269721984863
+        },
+        {
+          "intent": "contact_customer_service",
+          "score": 0.04106089845299721
+        },
+        {
+          "intent": "place_order",
+          "score": 0.03927317261695862
+        }
+      ],
+      "route": "payment"
+    },
+    {
+      "message": "Where is my refund?",
+      "expected": "track_refund",
+      "kind": "in_scope",
+      "intent": "track_refund",
+      "accepted": true,
+      "top3": [
+        {
+          "intent": "track_refund",
+          "score": 0.890524685382843
+        },
+        {
+          "intent": "get_refund",
+          "score": 0.0941387340426445
+        },
+        {
+          "intent": "delivery_period",
+          "score": 0.011502724140882492
+        }
+      ],
+      "route": "refund"
+    },
+    {
+      "message": "I forgot my account password.",
+      "expected": "recover_password",
+      "kind": "in_scope",
+      "intent": "recover_password",
+      "accepted": true,
+      "top3": [
+        {
+          "intent": "recover_password",
+          "score": 0.9979472756385803
+        },
+        {
+          "intent": "delete_account",
+          "score": 0.001902872696518898
+        },
+        {
+          "intent": "edit_account",
+          "score": 8.14258455648087e-05
+        }
+      ],
+      "route": "account"
+    },
+    {
+      "message": "How do I change my shipping address?",
+      "expected": "change_shipping_address",
+      "kind": "in_scope",
+      "intent": "change_shipping_address",
+      "accepted": true,
+      "top3": [
+        {
+          "intent": "change_shipping_address",
+          "score": 0.9999203681945801
+        },
+        {
+          "intent": "set_up_shipping_address",
+          "score": 6.285229028435424e-05
+        },
+        {
+          "intent": "delivery_options",
+          "score": 3.565534370864043e-06
+        }
+      ],
+      "route": "shipping"
+    },
+    {
+      "message": "I need help with something that happened yesterday.",
+      "expected": null,
+      "kind": "ambiguous",
+      "intent": "place_order",
+      "accepted": true,
+      "top3": [
+        {
+          "intent": "place_order",
+          "score": 0.3393164873123169
+        },
+        {
+          "intent": "contact_customer_service",
+          "score": 0.2006024718284607
+        },
+        {
+          "intent": "cancel_order",
+          "score": 0.17069017887115479
+        }
+      ],
+      "route": "order"
+    },
+    {
+      "message": "What is the weather in Rome this weekend?",
+      "expected": null,
+      "kind": "out_of_scope",
+      "intent": "check_refund_policy",
+      "accepted": true,
+      "top3": [
+        {
+          "intent": "check_refund_policy",
+          "score": 0.6424443125724792
+        },
+        {
+          "intent": "delivery_options",
+          "score": 0.17623281478881836
+        },
+        {
+          "intent": "contact_customer_service",
+          "score": 0.15663659572601318
+        }
+      ],
+      "route": "refund"
+    }
+  ],
+  "errors": {
+    "test": [
+      {
+        "true": "cancel_order",
+        "prediction": "place_order",
+        "count": 1
+      },
+      {
+        "true": "check_invoice",
+        "prediction": "get_invoice",
+        "count": 1
+      },
+      {
+        "true": "track_order",
+        "prediction": "track_refund",
+        "count": 1
+      },
+      {
+        "true": "registration_problems",
+        "prediction": "create_account",
+        "count": 1
+      },
+      {
+        "true": "create_account",
+        "prediction": "registration_problems",
+        "count": 1
+      }
+    ],
+    "typo_stress": [
+      {
+        "true": "get_invoice",
+        "prediction": "check_invoice",
+        "count": 27
+      },
+      {
+        "true": "check_payment_methods",
+        "prediction": "delivery_options",
+        "count": 26
+      },
+      {
+        "true": "payment_issue",
+        "prediction": "registration_problems",
+        "count": 23
+      },
+      {
+        "true": "delete_account",
+        "prediction": "cancel_order",
+        "count": 17
+      },
+      {
+        "true": "delete_account",
+        "prediction": "switch_account",
+        "count": 14
+      },
+      {
+        "true": "change_shipping_address",
+        "prediction": "edit_account",
+        "count": 11
+      },
+      {
+        "true": "cancel_order",
+        "prediction": "track_order",
+        "count": 10
+      },
+      {
+        "true": "change_order",
+        "prediction": "track_order",
+        "count": 9
+      }
+    ]
+  },
+  "cpu_latency_ms": 3.3873000065796077,
+  "cpu_latency_repeats": 100,
+  "same_checkpoint": true,
+  "split_overlap": 0
+}

@@ -1,0 +1,8 @@
+[
+  {"message":"Can I pay with a debit card?","expected":"check_payment_methods","kind":"in_scope"},
+  {"message":"Where is my refund?","expected":"track_refund","kind":"in_scope"},
+  {"message":"I forgot my account password.","expected":"recover_password","kind":"in_scope"},
+  {"message":"How do I change my shipping address?","expected":"change_shipping_address","kind":"in_scope"},
+  {"message":"I need help with something that happened yesterday.","expected":null,"kind":"ambiguous"},
+  {"message":"What is the weather in Rome this weekend?","expected":null,"kind":"out_of_scope"}
+]
